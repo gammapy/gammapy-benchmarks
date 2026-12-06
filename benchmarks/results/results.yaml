@@ -1,55 +1,55 @@
 analysis_3d:
-  CPU_max: 159.2
-  CPU_mean: 101.49230769230769
-  memory_peak: 1760.754
-  total_time: 20.1
+  CPU_max: 168.8
+  CPU_mean: 101.358
+  memory_peak: 1759.668
+  total_time: 25.703
 analysis_3d_joint:
-  CPU_max: 302.4
-  CPU_mean: 158.87238095238095
-  memory_peak: 3558.75
-  total_time: 158.898
+  CPU_max: 302.1
+  CPU_mean: 162.59328537170265
+  memory_peak: 3559.758
+  total_time: 210.314
 data_reduction_lst1:
-  CPU_max: 159.2
-  CPU_mean: 101.62222222222223
-  memory_peak: 1115.652
-  total_time: 18.599
+  CPU_max: 171.1
+  CPU_mean: 101.48723404255318
+  memory_peak: 1159.375
+  total_time: 24.126
 io:
-  CPU_max: 143.2
-  CPU_mean: 122.25
-  memory_peak: 874.324
-  total_time: 1.512
+  CPU_max: 171.2
+  CPU_mean: 117.425
+  memory_peak: 877.98
+  total_time: 2.515
 lightcurve_1d:
-  CPU_max: 159.2
-  CPU_mean: 107.4625
-  memory_peak: 774.031
-  total_time: 4.523
-lightcurve_3d:
-  CPU_max: 400.0
-  CPU_mean: 324.69851851851854
-  memory_peak: 1905.055
-  total_time: 68.672
-npred:
-  CPU_max: 153.3
-  CPU_mean: 102.8578947368421
-  memory_peak: 851.016
-  total_time: 10.052
-ring_background_estimator:
-  CPU_max: 159.2
-  CPU_mean: 103.73125
-  memory_peak: 1189.426
-  total_time: 8.541
-spectrum_1d:
-  CPU_max: 159.2
-  CPU_mean: 104.55384615384614
-  memory_peak: 776.867
-  total_time: 7.034
-spectrum_1d_joint:
-  CPU_max: 159.2
-  CPU_mean: 102.33461538461538
-  memory_peak: 801.508
-  total_time: 13.566
-tsmap_estimator:
   CPU_max: 169.2
-  CPU_mean: 106.69354838709677
-  memory_peak: 1144.281
-  total_time: 16.08
+  CPU_mean: 105.80833333333334
+  memory_peak: 774.008
+  total_time: 6.533
+lightcurve_3d:
+  CPU_max: 400.9
+  CPU_mean: 330.03229166666665
+  memory_peak: 1905.66
+  total_time: 97.585
+npred:
+  CPU_max: 167.2
+  CPU_mean: 102.64230769230768
+  memory_peak: 851.047
+  total_time: 13.569
+ring_background_estimator:
+  CPU_max: 169.1
+  CPU_mean: 103.38571428571429
+  memory_peak: 1187.156
+  total_time: 11.057
+spectrum_1d:
+  CPU_max: 171.2
+  CPU_mean: 103.92777777777778
+  memory_peak: 777.762
+  total_time: 9.549
+spectrum_1d_joint:
+  CPU_max: 171.1
+  CPU_mean: 101.95714285714286
+  memory_peak: 802.312
+  total_time: 18.099
+tsmap_estimator:
+  CPU_max: 181.1
+  CPU_mean: 107.21428571428571
+  memory_peak: 1123.957
+  total_time: 21.613
