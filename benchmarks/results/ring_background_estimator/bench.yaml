@@ -1,4 +1,4 @@
-data_preparation: 8.287630558013916
-run_asmooth: 0.8790216445922852
-compute_correlations: 0.0518186092376709
-compute_ExcessProfileEstimator: 0.051064252853393555
+data_preparation: 6.728699684143066
+run_asmooth: 0.6827478408813477
+compute_correlations: 0.03971409797668457
+compute_ExcessProfileEstimator: 0.038599491119384766
