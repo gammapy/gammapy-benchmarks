@@ -5,7 +5,7 @@ env:
 software:
   astropy: 8.0.3
   gammapy: 2.3.dev120+ga2fba6e83
-  numpy: 2.5.5
+  numpy: 2.6.0
   python_executable: /home/runner/work/gammapy-benchmarks/gammapy-benchmarks/.venv/bin/python
   python_version: 3.13.18
   scipy: 1.18.1
